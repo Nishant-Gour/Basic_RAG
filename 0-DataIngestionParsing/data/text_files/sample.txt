@@ -1,2 +1,8 @@
 This is a sample text file for testing. It contains multiple lines of text to demonstrate how we can read and process text files in Python.
 Line 1: This is the first line of the sample text file.
+ournal, diary, log, notes, or stories are the simplest everyday words for a blog, depending on what you're writing.
+• Journal or diary: Best for personal thoughts, daily life, or ongoing notes.
+• Log or notes: Short, casual options for updates, progress, or quick write-ups.
+• Stories or articles: Great if you're sharing experiences, guides, or longer posts.
+• Newsletter or updates: Handy if it's meant to keep readers or customers in the loop.
+
