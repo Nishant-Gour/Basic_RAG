@@ -1,0 +1,2 @@
+This is a sample text file for testing. It contains multiple lines of text to demonstrate how we can read and process text files in Python.
+Line 1: This is the first line of the sample text file.

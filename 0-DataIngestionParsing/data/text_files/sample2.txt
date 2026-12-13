@@ -1,0 +1,1 @@
+Second file for testing. It contains multiple lines of text to demonstrate how we can read and process text files in Python.
